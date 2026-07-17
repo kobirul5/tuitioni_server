@@ -1,7 +1,7 @@
 module.exports = {
     apps: [
         {
-            name: 'raalaaan',
+            name: 'tuitioni',
             script: './dist/server.js',
             args: 'start',
             env: {
